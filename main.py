@@ -20,7 +20,9 @@ Gate (GLM pairwise, official judge brief, both label orders):
   with margins 3 and 4, twice, stable.
 - vs the live round-2 entry it replaces: aggregate 0.55, then 0.50
   on confirmation -- never beaten by the entry it supersedes.
-117 characters, one line, deterministic output.
+117 characters, one line, deterministic output. The 6:27 silence is
+the hinge: after three quoted promises the owner stops even lying,
+so the escalation at 6:36 reads as a procedure, not a threat.
 """
 
 import os
